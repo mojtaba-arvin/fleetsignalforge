@@ -1,18 +1,27 @@
-# GitHub Repository Bootstrap
+# FleetSignalForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Fleet health and driver intelligence combining vehicle maintenance, mileage, telematics, and driver-behavior signals to help fleet teams understand vehicle condition, anticipate maintenance needs, and make better-informed safety and operations decisions.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Fleet operations generate useful but often disconnected signals: maintenance records describe service history, mileage describes usage, telematics describes vehicle operation, and driver-related observations provide additional context. FleetSignalForge is intended to bring these perspectives together so fleet operators can investigate changes, understand supporting evidence, and prioritize appropriate human-led follow-up.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Vehicle and fleet health context across maintenance history, mileage, and available telematics.
+- Driver-behavior and safety-related signals interpreted in operational context.
+- Explainable indicators that help identify potential maintenance needs and conditions requiring review.
+- Support for fleet, maintenance, and safety teams as they investigate and plan follow-up.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of measured prediction accuracy, accident reduction, failure prevention, or operational readiness.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not FleetSignalForge product capabilities.
 
 ## Why this exists
 
